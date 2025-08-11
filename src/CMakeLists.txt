@@ -1,4 +1,4 @@
-add_library(libmdb libmdb.cpp)
+add_library(libmdb process.cpp)
 add_library(mdb::libmdb ALIAS libmdb)
 
 set_target_properties(
@@ -7,12 +7,6 @@ set_target_properties(
 )
 
 target_compile_features(libmdb PUBLIC cxx_std_17)
-
-# target_include_directories(
-#     libmdb
-#     PRIVATE include
-#     PUBLIC ${CMAKE_SOURCE_DIR}/include
-# )
 
 target_include_directories(
     libmdb
