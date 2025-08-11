@@ -1,5 +1,6 @@
 add_executable(mdb mdb.cpp)
-target_link_libraries(mdb PRIVATE mdb::libmdb)
+target_link_libraries(mdb PRIVATE mdb::libmdb PkgConfig::libedit)
+# target_link_libraries(mdb PRIVATE mdb::libmdb libedit)
 
 include(GNUInstallDirs)
 install(
